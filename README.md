@@ -1,4 +1,4 @@
-# Pennywise — AI-Powered Trading Simulator & Personal Finance Mentor  
+# Pennywise : AI-Powered Trading Simulator & Personal Finance Mentor  
 
 🎥 **Demo Video:** https://drive.google.com/file/d/1p0mrRHZ-XNltI5Gm4tR2_mAafJMwmjdK/view?usp=sharing  
 
