@@ -13,10 +13,10 @@ Designed for beginners who want clarity, confidence, and a structured path into 
 ## What Pennywise Offers
 
 ### • Realistic Trading Experience  
-Virtual trading powered by live NSE data — buy, sell, track P/L, and build your portfolio in a safe environment.
+Virtual trading powered by live NSE data -  buy, sell, track P/L, and build your portfolio in a safe environment.
 
 ### • AI Mentor That Actually Guides  
-Not a chatbot — a financial mentor that analyses your goals, habits, trades, and portfolio to explain:
+Not a just chatbot but a financial mentor that analyses your goals, habits, trades, and portfolio to explain:
 - how much SIP you need for long-term goals,  
 - how to reach a target corpus,  
 - whether you’re overexposed in a stock,  
@@ -26,7 +26,7 @@ Not a chatbot — a financial mentor that analyses your goals, habits, trades, a
 XP, levels, streaks, badges, missions, SIP calculator, and personalised suggestions that grow as you do.
 
 ### • Designed for Young Investors  
-Clear explanations, real data, structured learning paths — without market noise or complexity overload.
+Clear explanations, real data, structured learning paths : without market noise or complexity overload.
 
 ---
 
