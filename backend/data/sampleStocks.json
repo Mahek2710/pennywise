@@ -1,0 +1,213 @@
+[
+  {
+    "symbol": "RELIANCE.NS",
+    "companyName": "Reliance Industries Ltd",
+    "price": 2456.75,
+    "changePercent": 1.25,
+    "volume": 12500000
+  },
+  {
+    "symbol": "TCS.NS",
+    "companyName": "Tata Consultancy Services",
+    "price": 3421.50,
+    "changePercent": -0.85,
+    "volume": 8500000
+  },
+  {
+    "symbol": "HDFCBANK.NS",
+    "companyName": "HDFC Bank Ltd",
+    "price": 1654.20,
+    "changePercent": 0.92,
+    "volume": 15200000
+  },
+  {
+    "symbol": "INFY.NS",
+    "companyName": "Infosys Ltd",
+    "price": 1523.80,
+    "changePercent": 1.45,
+    "volume": 9800000
+  },
+  {
+    "symbol": "ICICIBANK.NS",
+    "companyName": "ICICI Bank Ltd",
+    "price": 987.65,
+    "changePercent": -0.52,
+    "volume": 18700000
+  },
+  {
+    "symbol": "HINDUNILVR.NS",
+    "companyName": "Hindustan Unilever Ltd",
+    "price": 2543.90,
+    "changePercent": 0.35,
+    "volume": 3200000
+  },
+  {
+    "symbol": "BHARTIARTL.NS",
+    "companyName": "Bharti Airtel Ltd",
+    "price": 1123.45,
+    "changePercent": 2.15,
+    "volume": 11200000
+  },
+  {
+    "symbol": "SBIN.NS",
+    "companyName": "State Bank of India",
+    "price": 654.30,
+    "changePercent": -1.20,
+    "volume": 25400000
+  },
+  {
+    "symbol": "BAJFINANCE.NS",
+    "companyName": "Bajaj Finance Ltd",
+    "price": 7234.50,
+    "changePercent": 0.68,
+    "volume": 2100000
+  },
+  {
+    "symbol": "LICI.NS",
+    "companyName": "Life Insurance Corporation",
+    "price": 856.75,
+    "changePercent": 1.85,
+    "volume": 18900000
+  },
+  {
+    "symbol": "ITC.NS",
+    "companyName": "ITC Ltd",
+    "price": 432.10,
+    "changePercent": -0.25,
+    "volume": 15600000
+  },
+  {
+    "symbol": "LT.NS",
+    "companyName": "Larsen & Toubro Ltd",
+    "price": 3421.25,
+    "changePercent": 1.55,
+    "volume": 4500000
+  },
+  {
+    "symbol": "AXISBANK.NS",
+    "companyName": "Axis Bank Ltd",
+    "price": 1123.40,
+    "changePercent": -0.75,
+    "volume": 12300000
+  },
+  {
+    "symbol": "MARUTI.NS",
+    "companyName": "Maruti Suzuki India Ltd",
+    "price": 10234.50,
+    "changePercent": 0.95,
+    "volume": 3200000
+  },
+  {
+    "symbol": "SUNPHARMA.NS",
+    "companyName": "Sun Pharmaceutical Industries",
+    "price": 1234.80,
+    "changePercent": 0.42,
+    "volume": 5600000
+  },
+  {
+    "symbol": "ONGC.NS",
+    "companyName": "Oil & Natural Gas Corporation",
+    "price": 234.65,
+    "changePercent": -0.88,
+    "volume": 18900000
+  },
+  {
+    "symbol": "NTPC.NS",
+    "companyName": "NTPC Ltd",
+    "price": 321.45,
+    "changePercent": 1.12,
+    "volume": 15200000
+  },
+  {
+    "symbol": "WIPRO.NS",
+    "companyName": "Wipro Ltd",
+    "price": 456.30,
+    "changePercent": -0.35,
+    "volume": 9800000
+  },
+  {
+    "symbol": "POWERGRID.NS",
+    "companyName": "Power Grid Corporation",
+    "price": 287.90,
+    "changePercent": 0.65,
+    "volume": 11200000
+  },
+  {
+    "symbol": "ULTRACEMCO.NS",
+    "companyName": "UltraTech Cement Ltd",
+    "price": 9876.50,
+    "changePercent": 1.35,
+    "volume": 1200000
+  },
+  {
+    "symbol": "NESTLEIND.NS",
+    "companyName": "Nestle India Ltd",
+    "price": 23456.75,
+    "changePercent": 0.28,
+    "volume": 450000
+  },
+  {
+    "symbol": "TITAN.NS",
+    "companyName": "Titan Company Ltd",
+    "price": 3456.80,
+    "changePercent": -1.15,
+    "volume": 2100000
+  },
+  {
+    "symbol": "ADANIENT.NS",
+    "companyName": "Adani Enterprises Ltd",
+    "price": 2876.40,
+    "changePercent": 2.45,
+    "volume": 5600000
+  },
+  {
+    "symbol": "JSWSTEEL.NS",
+    "companyName": "JSW Steel Ltd",
+    "price": 876.25,
+    "changePercent": -0.58,
+    "volume": 8900000
+  },
+  {
+    "symbol": "HCLTECH.NS",
+    "companyName": "HCL Technologies Ltd",
+    "price": 1456.90,
+    "changePercent": 0.82,
+    "volume": 6700000
+  },
+  {
+    "symbol": "ASIANPAINT.NS",
+    "companyName": "Asian Paints Ltd",
+    "price": 3234.50,
+    "changePercent": 0.55,
+    "volume": 2100000
+  },
+  {
+    "symbol": "DIVISLAB.NS",
+    "companyName": "Divi's Laboratories Ltd",
+    "price": 3876.25,
+    "changePercent": -0.92,
+    "volume": 890000
+  },
+  {
+    "symbol": "BAJAJFINSV.NS",
+    "companyName": "Bajaj Finserv Ltd",
+    "price": 1654.30,
+    "changePercent": 1.25,
+    "volume": 3200000
+  },
+  {
+    "symbol": "TATAMOTORS.NS",
+    "companyName": "Tata Motors Ltd",
+    "price": 876.50,
+    "changePercent": -1.45,
+    "volume": 15200000
+  },
+  {
+    "symbol": "COALINDIA.NS",
+    "companyName": "Coal India Ltd",
+    "price": 432.80,
+    "changePercent": 0.75,
+    "volume": 18900000
+  }
+]
+
