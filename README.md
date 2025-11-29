@@ -1,4 +1,44 @@
-# Pennywise - Trading Simulator
+# Pennywise — AI-Powered Trading Simulator & Personal Finance Mentor  
+
+🎥 **Demo Video:** https://drive.google.com/file/d/1p0mrRHZ-XNltI5Gm4tR2_mAafJMwmjdK/view?usp=sharing  
+
+Pennywise is a modern, learning-first trading simulator that blends **real stock market data**,  
+**AI-driven financial guidance**, and **gamified learning** to help users understand investing  
+without risking real money.
+
+Designed for beginners who want clarity, confidence, and a structured path into personal finance.
+
+---
+
+## What Pennywise Offers
+
+### • Realistic Trading Experience  
+Virtual trading powered by live NSE data — buy, sell, track P/L, and build your portfolio in a safe environment.
+
+### • AI Mentor That Actually Guides  
+Not a chatbot — a financial mentor that analyses your goals, habits, trades, and portfolio to explain:
+- how much SIP you need for long-term goals,  
+- how to reach a target corpus,  
+- whether you’re overexposed in a stock,  
+- and what funds or strategies fit your timeline.
+
+### • Learning Through Progression  
+XP, levels, streaks, badges, missions, SIP calculator, and personalised suggestions that grow as you do.
+
+### • Designed for Young Investors  
+Clear explanations, real data, structured learning paths — without market noise or complexity overload.
+
+---
+
+
+
+
+
+
+
+
+
+
 
 A full-stack trading simulator application built with React + Vite and Node.js + Express.
 
